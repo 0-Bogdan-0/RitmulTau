@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "home": "Acasă",
+    "teachers": "Profesori",
+    "blog": "Blog",
+    "login": "Autentificare",
+    "register": "Înregistrare",
+    "logout": "Ieșire",
+    "dashboard": "Panou de control"
+  },
+  "home": {
+    "title": "Găsește-ți ritmul muzical",
+    "subtitle": "Învață un instrument în ritmul tău, cu profesori pasionați",
+    "cta": "Găsește un profesor"
+  },
+  "auth": {
+    "name": "Nume complet",
+    "email": "Email",
+    "password": "Parolă",
+    "loginTitle": "Autentificare",
+    "registerTitle": "Înregistrare",
+    "loginBtn": "Intră în cont",
+    "registerBtn": "Creează cont",
+    "noAccount": "Nu ai cont?",
+    "haveAccount": "Ai deja cont?",
+    "role": "Tip cont",
+    "student": "Elev",
+    "teacher": "Profesor"
+  },
+  "teachers": {
+    "title": "Profesorii noștri",
+    "instrument": "Instrument",
+    "price": "Preț/oră",
+    "rating": "Rating",
+    "book": "Rezervă lecție",
+    "viewProfile": "Vezi profil"
+  },
+  "booking": {
+    "title": "Rezervă o lecție",
+    "selectSlot": "Alege un slot disponibil",
+    "meetLink": "Link lecție online",
+    "confirm": "Confirmă rezervarea",
+    "success": "Rezervare făcută cu succes",
+    "status": "Status"
+  },
+  "blog": {
+    "title": "Blog",
+    "readMore": "Citește mai mult",
+    "newPost": "Articol nou"
+  },
+  "dashboard": {
+    "welcome": "Bun venit",
+    "myBookings": "Rezervările mele",
+    "myTutorials": "Tutorialele mele",
+    "myPosts": "Articolele mele",
+    "pendingTeachers": "Profesori în așteptare",
+    "approve": "Aprobă",
+    "reject": "Respinge"
+  },
+  "common": {
+    "save": "Salvează",
+    "cancel": "Anulează",
+    "delete": "Șterge",
+    "edit": "Editează",
+    "loading": "Se încarcă...",
+    "error": "A apărut o eroare",
+    "success": "Salvat cu succes"
+  }
+}

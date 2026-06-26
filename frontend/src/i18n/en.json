@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "home": "Home",
+    "teachers": "Teachers",
+    "blog": "Blog",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "dashboard": "Dashboard"
+  },
+  "home": {
+    "title": "Find your musical rhythm",
+    "subtitle": "Learn an instrument at your own pace, with passionate teachers",
+    "cta": "Find a teacher"
+  },
+  "auth": {
+    "name": "Full name",
+    "email": "Email",
+    "password": "Password",
+    "loginTitle": "Login",
+    "registerTitle": "Register",
+    "loginBtn": "Sign in",
+    "registerBtn": "Create account",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "role": "Account type",
+    "student": "Student",
+    "teacher": "Teacher"
+  },
+  "teachers": {
+    "title": "Our teachers",
+    "instrument": "Instrument",
+    "price": "Price/hour",
+    "rating": "Rating",
+    "book": "Book a lesson",
+    "viewProfile": "View profile"
+  },
+  "booking": {
+    "title": "Book a lesson",
+    "selectSlot": "Choose an available slot",
+    "meetLink": "Online lesson link",
+    "confirm": "Confirm booking",
+    "success": "Booking successful",
+    "status": "Status"
+  },
+  "blog": {
+    "title": "Blog",
+    "readMore": "Read more",
+    "newPost": "New post"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "myBookings": "My bookings",
+    "myTutorials": "My tutorials",
+    "myPosts": "My posts",
+    "pendingTeachers": "Pending teachers",
+    "approve": "Approve",
+    "reject": "Reject"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Saved successfully"
+  }
+}
